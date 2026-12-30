@@ -59,7 +59,7 @@ const working = [
             <tr>
               <td>Returned an honest <code>unknown</code></td>
               <td class="n big warn">{f.origin_unknown}</td>
-              <td class="muted">Mostly modern loans absent from every source we hold. A gap, not an error.</td>
+              <td class="muted">Modern loans no source of ours covers, and borrowed words whose source language we can't cite yet. A gap, not an error.</td>
             </tr>
             <tr>
               <td>Wrong</td>
@@ -134,11 +134,13 @@ const working = [
           Orthography can prove a word is not native. It can never say which language it came from.
           The remaining unknowns mostly need a lexicon we do not have.
         </dd>
-        <dt>One word list has no licence</dt>
+        <dt>The origin score fell when we changed a source</dt>
         <dd class="ta">
-          It is graded D, declared in every answer that rests on it, and named on
-          <a href="/sources"> the sources page</a>. The fix is an authenticated glossary, not a
-          better disclaimer.
+          On the same day, with the same etymology data, it went from {f.origin_correct_before_swap} to
+          {' '}{f.origin_correct}, and honest unknowns rose from {f.origin_unknown_before_swap} to
+          {' '}{f.origin_unknown}. The retired word lists let the tool say "Sanskrit" for any word they
+          held. The <a href="/sources">new lexicon</a> shows only that a word was treated as borrowed, so
+          the tool stops there until an etymology names the language.
         </dd>
         <dt>The lift has not been measured</dt>
         <dd class="ta">
