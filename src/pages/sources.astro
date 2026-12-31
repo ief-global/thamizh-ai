@@ -11,15 +11,15 @@ const pages: Record<string, string> = {
 };
 const order = [
   'tholkappiyam', 'nannul', 'curated_rule_tables', 'thamizhimorph', 'curated_verb_paradigms',
-  'english_loanwords_dakshina', 'tamil_wiktionary', 'en_wiktionary_etymology', 's2pt',
-  'kalaichol', 'madras_tamil_lexicon',
+  'english_loanwords_dakshina', 'tamil_wiktionary', 'en_wiktionary_etymology',
+  'pavanar_neelambikai', 'kalaichol', 'madras_tamil_lexicon',
 ];
 const rows = order.map((k) => ({ key: k, ...(s.sources as Record<string, any>)[k] }));
 
 const asks = [
   { href: '/sources/tva', ta: 'தமிழ் இணையக் கல்விக்கழகம்', name: 'Tamil Virtual Academy',
     what: 'The கலைச்சொல் glossaries, in machine-readable form, and a licence statement for the archive.',
-    why: 'It would retire the one genuine licence gap this project ships.' },
+    why: 'It would add modern technical terms, which our two pinned word lists do not have.' },
   { href: '/sources/aalamaram', ta: 'ஆலமரம்', name: 'Aalamaram',
     what: 'Where the treebank is distributed, and under what terms.',
     why: 'Ten thousand annotated sentences would let us check our morphology at scale instead of one word at a time.' },
@@ -33,7 +33,7 @@ const asks = [
   description="Every source this project grounds on, with its evidential grade and what we are legally allowed to do with it, kept as separate questions."
   derivesFrom={[
     { label: 'the source registry', href: 'https://github.com/ief-global/thamizh-mcp/blob/main/data/sources.json' },
-    { label: 'DECISIONS.md D-016 and D-017', href: 'https://github.com/ief-global/thamizh-mcp-design/blob/main/DECISIONS.md' },
+    { label: 'DECISIONS.md D-016, D-017 and D-032', href: 'https://github.com/ief-global/thamizh-mcp-design/blob/main/DECISIONS.md' },
   ]}
 >
   <div class="wrap">
@@ -108,19 +108,21 @@ const asks = [
     </section>
 
     <section>
-      <h2>The one licence gap we ship</h2>
+      <h2>A licence gap we closed</h2>
       <p>
-        The <span class="ta">தனித்தமிழ்</span> word lists we use for native equivalents have
-        <b> no stated licence</b>. No LICENSE file, no terms in the README, and no upstream commit
-        since 2020. An earlier claim that they were MIT was withdrawn when nobody could find the
-        basis for it.
+        The word lists we first used for native equivalents had <b>no stated licence</b>, and nobody
+        had touched them since 2020. We said so on this page for months. Now they're gone.
       </p>
       <p>
-        We could quietly drop the sentence and most readers would never know. It stays because the
-        whole argument of this project is that a claim you cannot check is worth nothing, and that
-        has to apply to our own claims first. The fix is not a better disclaimer. It is an
-        authenticated glossary, which is exactly what we are asking
-        <a href="/sources/tva">the Tamil Virtual Academy</a> for.
+        Two published <span class="ta">தனித்தமிழ்</span> works replaced them: a compilation of
+        <span class="ta">தேவநேயப் பாவாணர்</span>'s words by <span class="ta">வள்ளுவர் வள்ளலார் வட்டம்</span>,
+        and <span class="ta">தி. நீலாம்பிகையம்மையார்</span>'s 1938 list. Every suggestion names its work and
+        its page.
+      </p>
+      <p>
+        Two limits, stated plainly. Their CC0 licence is what archive.org's record says, and an uploader
+        set it, not the publisher. And both works argue for pure Tamil, so a suggestion is a word printed
+        there. It isn't proof of what people say today.
       </p>
     </section>
 
